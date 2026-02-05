@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ML / data artifacts
+data/
+benchmarks/
+evaluation/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
