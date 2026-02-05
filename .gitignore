@@ -4,10 +4,8 @@ __pycache__/
 *.pyc
 *.pyo
 
-# ML / data artifacts
-data/
-benchmarks/
-evaluation/
+# Logs
+.pipeline_output.log
 
 # OS / editor
 .DS_Store
